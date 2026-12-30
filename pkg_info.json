@@ -1,0 +1,8 @@
+{
+  "filename": "EnsDb.Rnorvegicus.v79_2.99.0.tar.gz",
+  "maintainer": "Johannes Rainer <johannes.rainer@eurac.edu>",
+  "package": "EnsDb.Rnorvegicus.v79",
+  "source_ver": "src/contrib/EnsDb.Rnorvegicus.v79_2.99.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/EnsDb.Rnorvegicus.v79_2.99.0.tar.gz",
+  "version": "2.99.0"
+}
